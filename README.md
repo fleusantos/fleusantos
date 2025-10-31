@@ -1,10 +1,12 @@
 <div align="center">
-  <h1> Web & AI & Data Visualization </h1>
+  <h1> Senior Software Engineer | Web, AI, and Data Visualization </h1>
 </div>
 
 ### <font color="#3498DB">Services</font>
 
-<h4> React & Python Full-Stack Development • AI/ML Integration • Data Visualization </h4>
+<h4> I’m a senior software engineer with 8+ years of experience designing and building large-scale web platforms, AI-powered systems, and interactive data visualization tools. My work spans full-stack development with React, Next.js, and Python/Django, backend architecture with Node.js and .NET, and scalable cloud environments across AWS and Azure.
+
+I’ve engineered AI automation pipelines, integrated OpenAI and LangChain workflows, and built analytics dashboards for platforms serving millions of users. I focus on delivering high-performing, maintainable systems that blend strong engineering fundamentals with modern AI and data visualization capabilities. </h4>
 
 ### ⚙️ &nbsp;GitHub Analytics
 
